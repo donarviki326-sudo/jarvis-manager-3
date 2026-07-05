@@ -1,0 +1,1 @@
+Vercel-ready starter. Move existing Express routes into api/index.js and export app.
