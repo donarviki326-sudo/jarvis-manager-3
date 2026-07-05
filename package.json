@@ -8,7 +8,7 @@
   },
   "scripts": {
     "dev": "vercel dev",
-    "start": "vercel dev"
+    "start": "node server.js"
   },
   "dependencies": {
     "express": "^4.18.2",
